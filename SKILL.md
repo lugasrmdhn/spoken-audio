@@ -16,6 +16,12 @@
 - Use [Podcast Production](/opt/muse/skills/generate_podcast/SKILL.md) for a researched episode, a recurring briefing or anything published to a podcast feed.
 
 <!-- podcast-designed-voices-off-only:end -->
+## House adaptation — how lugas works
+
+- Voice samples and auditions for lugas are delivered as VIDEO (mp4) — wrap the audio in an mp4 (a still frame or waveform is fine); never send him an audio-only file to judge a voice by.
+- Channel dubbing does NOT use this skill's TTS: DoyanBelajar and BlockTruth dub with Gemini TTS per ~/workspace/doyanbelajar/GEMINI_TTS_RULES.md, Paloetive with its locked system voice — see the channel PATEN files. This skill is for voice notes and quick one-off narration.
+- Verify before delivering: transcribe the rendered file back (faster-whisper, ~/workspace/whisper-venv) and check the words match the script; a synthesis that "completed" is not proof.
+
 ## Prepare the words
 
 - Establish what should be said, the language and any voice preference from the request and the conversation.
